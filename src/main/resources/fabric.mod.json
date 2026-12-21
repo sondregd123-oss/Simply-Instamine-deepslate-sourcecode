@@ -1,12 +1,15 @@
 {
   "schemaVersion": 1,
-  "id": "kunadas-deepslate-instamine",
-  "version": "1.0.0",
-  "name": "Kunada's Deepslate Instamine",
+  "id": "${id}",
+  "version": "${version}",
+  "name": "${name}",
   "description": "Instantly mine Deepslate with Efficiency V and Haste II!",
   "authors": [
     "Kunada"
   ],
+  "contact": {
+    "sources": "https://github.com/sondregd123-oss/Simply-Instamine-deepslate-sourcecode"
+  },
   "license": "MIT",
   "environment": "*",
   "entrypoints": {
@@ -15,9 +18,9 @@
     ]
   },
   "depends": {
-    "fabricloader": ">=0.18.2",
-    "minecraft": "1.21.11",
-    "java": ">=21",
+    "fabricloader": ">=${loader}",
+    "minecraft": "${minecraft}",
+    "java": ">=${java}",
     "fabric-api": "*"
   }
 }
