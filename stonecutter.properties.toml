@@ -7,7 +7,7 @@ mod.id = "kunadas_deepslate_instamine"
 mod.fabric_id = "kunadas-deepslate-instamine"
 # Start of the jar file names
 mod.file_name = "simply-instamine-deepslate"
-mod.name = "Kunada's Deepslate Instamine"
+mod.name = "Simply Instamine Deepslate"
 mod.group = "com.kunada"
 mod.version = "1.1.0"
 
