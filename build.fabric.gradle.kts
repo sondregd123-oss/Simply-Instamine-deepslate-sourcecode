@@ -5,7 +5,7 @@ plugins {
 
 // Do not set `group` here: Stonecutter uses it internally.
 version = "${sc.properties["mod.version"]}+${sc.current.version}"
-base.archivesName = "${sc.properties["mod.id"]}-fabric"
+base.archivesName = "${sc.properties["mod.file_name"]}-fabric"
 
 val requiredJava: JavaVersion = when {
     sc.current.parsed >= "26.1" -> JavaVersion.VERSION_25

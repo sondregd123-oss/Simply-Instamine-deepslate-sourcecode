@@ -5,7 +5,7 @@ plugins {
 }
 
 version = "${sc.properties["mod.version"]}+${sc.current.version}"
-base.archivesName = "${sc.properties["mod.id"]}-neoforge"
+base.archivesName = "${sc.properties["mod.file_name"]}-neoforge"
 
 val requiredJava: JavaVersion = when {
     sc.current.parsed >= "26.1" -> JavaVersion.VERSION_25

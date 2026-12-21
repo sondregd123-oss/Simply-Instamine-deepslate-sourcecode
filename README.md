@@ -9,7 +9,7 @@ Fabric also needs [Fabric API](https://modrinth.com/mod/fabric-api).
 
 | Minecraft      | Fabric jar                                   | NeoForge jar                                   |
 |----------------|----------------------------------------------|------------------------------------------------|
-| 1.21 – 1.21.1  | `kunadas_deepslate_instamine-fabric-…+1.21.1`  | `kunadas_deepslate_instamine-neoforge-…+1.21.1`  |
+| 1.21 – 1.21.1  | `simply-instamine-deepslate-fabric-…+1.21.1`  | `simply-instamine-deepslate-neoforge-…+1.21.1`  |
 | 1.21.4         | `…-fabric-…+1.21.4`                           | `…-neoforge-…+1.21.4`                           |
 | 1.21.8         | `…-fabric-…+1.21.8`                           | `…-neoforge-…+1.21.8`                           |
 | 1.21.10        | `…-fabric-…+1.21.10`                          | `…-neoforge-…+1.21.10`                          |
