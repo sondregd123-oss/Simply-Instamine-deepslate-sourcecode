@@ -1,0 +1,81 @@
+# Mod info and per-version dependency versions.
+# To support another Minecraft version: add a section here and a `match(...)` line in settings.gradle.kts.
+
+# NeoForge mod ids may only use a-z, 0-9 and _ (no dashes)
+mod.id = "kunadas_deepslate_instamine"
+# Fabric keeps the original id so existing installs see it as the same mod
+mod.fabric_id = "kunadas-deepslate-instamine"
+mod.name = "Kunada's Deepslate Instamine"
+mod.group = "com.kunada"
+mod.version = "1.1.0"
+
+deps.fabric_loader = "0.20.1"
+loomx.loom_version = "1.20.2"
+
+# mc_compat = which Minecraft versions the jar says it runs on
+# (Fabric range syntax in [fabric."x"], Maven range syntax in [neoforge."x"])
+
+[fabric."1.21.1"]
+mod.mc_compat = ">=1.21 <=1.21.1"
+deps.fabric_api = "0.116.19+1.21.1"
+
+[neoforge."1.21.1"]
+mod.mc_compat = "[1.21, 1.21.1]"
+deps.neo_loader = "21.1.268"
+
+[fabric."1.21.4"]
+mod.mc_compat = "1.21.4"
+deps.fabric_api = "0.119.4+1.21.4"
+
+[neoforge."1.21.4"]
+mod.mc_compat = "[1.21.4]"
+deps.neo_loader = "21.4.161"
+
+[fabric."1.21.8"]
+mod.mc_compat = "1.21.8"
+deps.fabric_api = "0.136.1+1.21.8"
+
+[neoforge."1.21.8"]
+mod.mc_compat = "[1.21.8]"
+deps.neo_loader = "21.8.57"
+
+[fabric."1.21.10"]
+mod.mc_compat = "1.21.10"
+deps.fabric_api = "0.138.4+1.21.10"
+
+[neoforge."1.21.10"]
+mod.mc_compat = "[1.21.10]"
+deps.neo_loader = "21.10.64"
+
+[fabric."1.21.11"]
+mod.mc_compat = "1.21.11"
+deps.fabric_api = "0.141.7+1.21.11"
+
+[neoforge."1.21.11"]
+mod.mc_compat = "[1.21.11]"
+deps.neo_loader = "21.11.48"
+
+[fabric."26.1.2"]
+mod.mc_compat = "~26.1"
+deps.fabric_api = "0.155.5+26.1.2"
+
+[neoforge."26.1.2"]
+mod.mc_compat = "[26.1, 26.2)"
+deps.neo_loader = "26.1.2.130"
+
+[fabric."26.3"]
+mod.mc_compat = "~26.3"
+deps.fabric_api = "0.170.0+26.3"
+
+[neoforge."26.3"]
+mod.mc_compat = "[26.3, 26.4)"
+deps.neo_loader = "26.3.0.119"
+
+[fabric."26.4.1"]
+mod.mc_compat = "~26.4"
+deps.fabric_api = "0.170.0+26.4.1"
+
+# NeoForge for 26.4 is still in beta
+[neoforge."26.4.1"]
+mod.mc_compat = "[26.4, 26.5)"
+deps.neo_loader = "26.4.1.4-beta"
